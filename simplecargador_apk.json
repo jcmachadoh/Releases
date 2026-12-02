@@ -1,8 +1,0 @@
-{
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/jcmachadoh/Releases/main/simplecargador-1.1.0-2.apk",
-  "notes": "Esta actualización prepara las próximas funciones: muestreo de batería, energía diaria y medición de corriente más precisa. Tu historial de cargas se conserva.",
-  "sha256": "0ce23bb03a4e77fd83666d270fa76227f74a69a58f4755be3d58c6a3fd72ffaa",
-  "sizeBytes": 1731981
-}
