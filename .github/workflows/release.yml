@@ -13,6 +13,7 @@ on:
     tags:
       - 'cu.jcmachadoh.controlsaldo-v*'
       - 'cu.jcmachadoh.simplecargador-v*'
+      - 'jcmachadoh.com.descansofeliz-v*'
 
 permissions:
   contents: write
