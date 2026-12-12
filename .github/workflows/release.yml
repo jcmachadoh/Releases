@@ -1,16 +1,18 @@
 name: Publish APK release
 
 # Se dispara al subir un tag con el formato:
-#   cu.jcmachadoh.simplecontacto-v<versionName>-<versionCode>
+#   <applicationId>-v<versionName>-<versionCode>
 #
 # Crea el Release de GitHub con el APK y el JSON que ya están en el árbol del tag.
 # Así el flujo es: script local -> commit + push del tag -> GitHub crea el Release solo.
 # No necesita tokens personales: usa el GITHUB_TOKEN efímero del workflow.
+# El repo es compartido: se conserva el patrón de las demás apps.
 
 on:
   push:
     tags:
-      - 'cu.jcmachadoh.simplecontacto-v*'
+      - 'cu.jcmachadoh.controlsaldo-v*'
+      - 'cu.jcmachadoh.simplecargador-v*'
 
 permissions:
   contents: write
